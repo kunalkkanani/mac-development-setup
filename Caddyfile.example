@@ -1,0 +1,23 @@
+laravel-test.local {
+    reverse_proxy localhost:8001
+}
+
+django-test.local {
+    reverse_proxy localhost:8002
+}
+
+fastapi-test.local {
+    reverse_proxy localhost:8003
+}
+
+nextjs-test.local {
+    reverse_proxy localhost:3001
+}
+
+openwebui.local {
+    reverse_proxy localhost:3000
+}
+
+comfyui.local {
+    reverse_proxy localhost:8188
+}
